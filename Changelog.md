@@ -3,7 +3,7 @@
   - 升级 OpenCore 至 1.0.8 RELEASE，补齐配置字段与 HideVerbose，修正 HfsPlus 文件名大小写并转换 PlayChime 类型。
   - 更新 Lilu 至 1.7.2；VirtualSMC、SMCProcessor、SMCSuperIO、SMCBatteryManager、SMCLightSensor 至 1.3.8；WhateverGreen 至 1.7.1；AppleALC 至 1.9.8；NVMeFix 至 1.1.3。
   - 从本机 CLOVER 目录恢复配置已引用但 OC 目录缺失的 5 个机型专用 SSDT，未重新生成其内容。
-  - IntelBluetoothFirmware 与 IntelBluetoothInjector 从核心 EFI 移出，转入 `experimental/be200-tahoe-26.7.3` 单独评估。
+  - IntelBluetoothFirmware 与 IntelBluetoothInjector 从核心 EFI 移出，转入 `experimental/wireless-bluetooth-tahoe-26.7.3` 单独评估。
   - 原 EFI 备份为 `Backup/EFI-master-a2ac1dff864e.zip`；核心配置通过 OpenCore 1.0.8 ocvalidate，启用路径与 Kext 文件检查通过。
   - 未声称 AC 9462、蓝牙、触控板、电池、睡眠或 Continuity 在 Tahoe 26.7.3 上可用。
 
