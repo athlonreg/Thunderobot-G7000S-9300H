@@ -1,5 +1,13 @@
 # Thunderobot-G7000S-9300h
 
+## 蓝牙实验分支
+
+- 本分支：`experimental/wireless-bluetooth-tahoe-26.7.3`，目标系统写作 macOS Tahoe 26.7.3；未在实机验证。
+- 使用 IntelBluetoothFirmware 2.5.1 与 BlueToolFixup 2.7.2；旧 IntelBluetoothInjector 不再加载。
+- 本机无线网卡为 Intel AC 9462，公开资料中缺少其在 Tahoe 26.7.3 下的完整验证记录；本分支不提供 Wi-Fi 驱动升级。
+- 实验配置 SHA-256：`590b381c86195f6f9eaaff0547a102fe047ea85f3b5389d4dc7df6457c63b469`。
+- OpenCore 1.0.8 `ocvalidate` 结果为 `No issues found.`；蓝牙配对、睡眠唤醒和 Continuity 均未验证。
+
 ## OpenCore 1.0.8 升级记录
 
 - 本次分支：`update/opencore-1.0.8-tahoe-26.7.3`，目标系统为 macOS Tahoe 26.7.3；尚未在本机验证。

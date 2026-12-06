@@ -1,3 +1,8 @@
+- 2026-12-6（实验分支）
+  - 新增 `experimental/wireless-bluetooth-tahoe-26.7.3`。
+  - 使用 IntelBluetoothFirmware 2.5.1 与 BlueToolFixup 2.7.2，替换原 1.1/2.5.0 蓝牙组件并停止加载 IntelBluetoothInjector。
+  - AC 9462 的 Wi-Fi 驱动未升级；Tahoe 26.7.3 下的蓝牙、睡眠唤醒及 Continuity 未验证。
+  - 实验配置通过 OpenCore 1.0.8 ocvalidate。
 - 2026-12-6
   - 新增 `update/opencore-1.0.8-tahoe-26.7.3`，目标系统为 macOS Tahoe 26.7.3；尚未在本机验证。
   - 升级 OpenCore 至 1.0.8 RELEASE，补齐配置字段与 HideVerbose，修正 HfsPlus 文件名大小写并转换 PlayChime 类型。
