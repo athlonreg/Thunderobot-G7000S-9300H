@@ -1,5 +1,17 @@
 # Thunderobot-G7000S-9300h
 
+## OpenCore 1.0.8 升级记录
+
+- 本次分支：`update/opencore-1.0.8-tahoe-26.7.3`，目标系统为 macOS Tahoe 26.7.3；尚未在本机验证。
+- 引导升级至 OpenCore 1.0.8 RELEASE；补齐配置字段与 `HideVerbose`，修正 HfsPlus 文件名，转换 PlayChime 类型。
+- 更新 Lilu 1.7.2、VirtualSMC/SMCProcessor/SMCSuperIO/SMCBatteryManager/SMCLightSensor 1.3.8、WhateverGreen 1.7.1、AppleALC 1.9.8、NVMeFix 1.1.3。
+- 从本机 CLOVER 目录恢复配置已引用但 OC 目录缺失的 5 个机型专用 SSDT，未修改其内容。
+- IntelBluetoothFirmware 与 IntelBluetoothInjector 已从核心 EFI 移出，转入 `experimental/wireless-bluetooth-tahoe-26.7.3` 单独评估。
+- 原 EFI 备份：`Backup/EFI-master-a2ac1dff864e.zip`，SHA-256 `4819fe31eb81906da9913682cdb92ae5d8893c522bc07ec66bf7f7ace380a665`。
+- 核心配置 SHA-256：`513d2a0da6c6d9b6f98cbcd303b16bdd5888ff0c69a01b81d874009bce876095`。
+- OpenCore 1.0.8 `ocvalidate` 结果为 `No issues found.`；启用路径和 Kext 文件检查通过。
+- AC 9462、蓝牙、触控板、电池、睡眠和 Continuity 在 Tahoe 下均未验证。
+
 - 注意：鲁大师会把无线网卡AC9462错误的识别成AC9560
 
 - **[EFI 更新日志](https://github.com/athlonreg/Thunderobot-G7000S-9300H/blob/master/Changelog.md)**
